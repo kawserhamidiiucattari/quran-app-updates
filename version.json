@@ -1,6 +1,62 @@
 {
-    "versionCode":  108,
-    "versionName":  "3.95",
-    "apkUrl":  "https://github.com/kawserhamidiiucattari/quran-app-updates/releases/download/v3.95/QuranKarim.apk",
-    "sha256":  "edd7cf6bcab4638e6135e7a89d6ce4b06b4c2089d609f9b1605037079bcbb303"
+    "versionCode":  128,
+    "versionName":  "4.15",
+    "apkUrl":  "https://github.com/kawserhamidiiucattari/quran-app-updates/releases/download/v4.15/QuranKarim.apk",
+    "sha256":  "d05951a108f02724d3ed644a6cda5168ed79aff0b4652067e6d2066de6732d42",
+    "releaseNotes":  [
+                         {
+                             "value":  "Private Admin Panel-এ Post Message ও Notification আলাদা tab, Firestore auto Document ID ও transaction-ভিত্তিক MSG/NTF serial allocation।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  1
+                         },
+                         {
+                             "value":  "Firebase server timestamp, admin metadata, একই Document ID-র Custom Data, History pagination (100 per query), ID/title/date/category search।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  2
+                         },
+                         {
+                             "value":  "Edit-এ ID/serial স্থায়ী, Duplicate-এ নতুন ID, Active/Inactive ও Resend একই ID; পুরোনো notice_001 অক্ষত।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  3
+                         },
+                         {
+                             "value":  "Owner-only transaction ও counter rules; Offline publish বন্ধ, নিরাপদ backend না থাকায় Push Send বন্ধ। Spark Free বহাল; Console FCM ব্যবহার করুন।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  4
+                         },
+                         {
+                             "value":  "আগের বাংলা/English interface, কানযুল ঈমান, আলাদা Default Hide টীকা, original icon, Ramadan, Quiz, Mosque, Firebase ও User Data source বহাল।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  5
+                         },
+                         {
+                             "value":  "Testing candidate: নতুন rules-এর live/emulator authorization, APK build/sign/phone test, অবশিষ্ট UI translation ও ধর্মীয়/rights review বাকি।",
+                             "PSPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs\\RELEASE_NOTES_v4_15_BN.txt",
+                             "PSParentPath":  "E:\\quran web site\\QuranWebViewAndroid\\docs",
+                             "PSChildName":  "RELEASE_NOTES_v4_15_BN.txt",
+                             "PSDrive":  "E",
+                             "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                             "ReadCount":  6
+                         }
+                     ]
 }
